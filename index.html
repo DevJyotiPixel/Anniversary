@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary!</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hearts-container" id="heartsContainer"></div>
+
+  <div class="card">
+    <div class="subtitle">Celebrating Love & Togetherness</div>
+    <h1>Happy Anniversary</h1>
+    <!-- Edit their names below -->
+    <div class="names">Dearest Apaa & Bhai ❤️</div>
+
+    <!-- Photo Carousel -->
+    <div class="slideshow-wrapper">
+      <img id="slideImage" class="slide-img" src="" alt="Couple Memory" />
+      <div id="slideCaption" class="caption"></div>
+      <button class="nav-btn prev" onclick="changeSlide(-1)">&#10094;</button>
+      <button class="nav-btn next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+
+    <div class="dots" id="dotsContainer"></div>
+
+    <!-- Main Anniversary Message -->
+    <p class="message">
+      Watching the two of you build a life filled with laughter, patience, and endless love is truly inspiring. May your bond grow stronger with every passing year!
+    </p>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
